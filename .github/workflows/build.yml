@@ -9,7 +9,7 @@ jobs:
         with: { distribution: temurin, java-version: '17' }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.7' }
-      - run: unzip -o musik-apkv2.0.zip
+      - run: unzip -o musik-apkv2.1.zip
       - run: gradle assembleDebug && mv app/build/outputs/apk/debug/app-debug.apk music.apk
       - uses: actions/upload-artifact@v4
         with:
